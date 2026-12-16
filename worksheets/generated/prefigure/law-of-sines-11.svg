@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="law-of-sines-figure" width="900" height="310" viewBox="0 0 900 310">
+  <defs>
+    <clipPath id="law-of-sines-__clipPath-0">
+      <rect x="300.0" y="5.0" width="300.0" height="300.0"/>
+    </clipPath>
+    <clipPath id="law-of-sines-__clipPath-1">
+      <rect x="300.0" y="5.0" width="300.0" height="300.0"/>
+    </clipPath>
+  </defs>
+  <g id="law-of-sines-__group-0">
+    <path id="law-of-sines-__path-0" d="M 572.7 225.0 L 354.5 225.0 L 518.2 25.0 Z" stroke="black" stroke-width="2" fill="none" clip-path="url(#law-of-sines-__clipPath-1)"/>
+  </g>
+  <g id="law-of-sines-__g-0">
+    <g id="law-of-sines-__label-0" transform="translate(385.7,208.2) translate(0.0,-13.2)">
+      <g id="law-of-sines-__g-3">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
+          <defs>
+            <path id="law-of-sines-MJX-2-NCM-I-1D436" d="M148 218C148 346 204 476 267 548C318 607 406 666 505 666C609 666 660 587 660 479C660 470 657 438 657 429C657 420 663 415 676 415C681 415 685 416 688 417C693 424 696 431 698 438L760 691C760 700 755 705 745 705C741 705 735 701 727 692L662 619C623 676 568 705 497 705C442 705 388 692 333 667C222 615 141 533 89 421C63 366 50 310 50 253C50 173 75 108 126 56C177 4 242-22 322-22C401-22 473 7 538 64C565 87 588 115 607 146C634 191 648 222 648 241C648 250 643 255 632 255C623 255 618 251 616 242C595 177 562 125 517 88C460 41 400 17 338 17C218 17 148 98 148 218Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:C" data-semantic-speech="upper C">
+                <use data-c="1D436" xlink:href="#law-of-sines-MJX-2-NCM-I-1D436"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <path stroke="black" stroke-width="2" fill="none" d="M 373.5 201.8 L 373.7 202.0 L 374.0 202.1 L 374.2 202.3 L 374.4 202.5 L 374.6 202.6 L 374.7 202.8 L 374.9 203.0 L 375.1 203.2 L 375.3 203.4 L 375.5 203.6 L 375.7 203.7 L 375.9 203.9 L 376.1 204.1 L 376.3 204.3 L 376.4 204.5 L 376.6 204.7 L 376.8 204.9 L 377.0 205.1 L 377.2 205.3 L 377.3 205.5 L 377.5 205.7 L 377.7 205.9 L 377.8 206.1 L 378.0 206.3 L 378.2 206.5 L 378.3 206.7 L 378.5 206.9 L 378.7 207.2 L 378.8 207.4 L 379.0 207.6 L 379.1 207.8 L 379.3 208.0 L 379.4 208.2 L 379.6 208.5 L 379.7 208.7 L 379.9 208.9 L 380.0 209.1 L 380.1 209.4 L 380.3 209.6 L 380.4 209.8 L 380.5 210.0 L 380.7 210.3 L 380.8 210.5 L 380.9 210.7 L 381.1 211.0 L 381.2 211.2 L 381.3 211.4 L 381.4 211.7 L 381.5 211.9 L 381.7 212.2 L 381.8 212.4 L 381.9 212.6 L 382.0 212.9 L 382.1 213.1 L 382.2 213.4 L 382.3 213.6 L 382.4 213.9 L 382.5 214.1 L 382.6 214.4 L 382.7 214.6 L 382.8 214.8 L 382.9 215.1 L 383.0 215.4 L 383.0 215.6 L 383.1 215.9 L 383.2 216.1 L 383.3 216.4 L 383.4 216.6 L 383.4 216.9 L 383.5 217.1 L 383.6 217.4 L 383.6 217.6 L 383.7 217.9 L 383.8 218.2 L 383.8 218.4 L 383.9 218.7 L 383.9 218.9 L 384.0 219.2 L 384.0 219.5 L 384.1 219.7 L 384.1 220.0 L 384.2 220.2 L 384.2 220.5 L 384.2 220.8 L 384.3 221.0 L 384.3 221.3 L 384.3 221.6 L 384.4 221.8 L 384.4 222.1 L 384.4 222.3 L 384.5 222.6 L 384.5 222.9 L 384.5 223.1 L 384.5 223.4 L 384.5 223.7 L 384.5 223.9 L 384.5 224.2 L 384.5 224.5 L 384.5 224.7 L 384.5 225.0"/>
+  </g>
+  <g id="law-of-sines-__g-1">
+    <g id="law-of-sines-__label-1" transform="translate(511.9,58.3) translate(-6.9,-0.0)">
+      <g id="law-of-sines-__g-4">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
+          <defs>
+            <path id="law-of-sines-MJX-3-NCM-I-1D435" d="M756 543C756 634 666 683 568 683L236 683C213 683 203 682 203 659C203 643 223 644 235 644C265 643 283 641 288 640C293 639 295 636 295 631C295 629 294 623 291 613L159 82C154 60 144 47 129 42C122 40 104 39 73 39C52 39 42 31 42 15C42 5 52 0 73 0L426 0C491 0 551 20 608 59C671 102 703 155 703 217C703 296 638 344 567 358C655 379 756 446 756 543M554 644C623 644 658 612 658 547C658 496 638 454 596 420C554 386 507 370 456 370L317 370L377 610C385 644 385 644 427 644M582 299C596 276 603 253 603 228C603 176 583 131 542 94C501 57 455 39 402 39L267 39C257 39 250 39 246 40C240 40 237 42 237 45C237 46 237 49 238 53C269 180 293 276 309 340L493 340C536 340 565 326 582 299Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:B" data-semantic-speech="upper B">
+                <use data-c="1D435" xlink:href="#law-of-sines-MJX-3-NCM-I-1D435"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <path stroke="black" stroke-width="2" fill="none" d="M 526.1 53.9 L 525.8 54.0 L 525.5 54.1 L 525.2 54.2 L 525.0 54.2 L 524.7 54.3 L 524.4 54.3 L 524.1 54.4 L 523.9 54.5 L 523.6 54.5 L 523.3 54.6 L 523.0 54.6 L 522.7 54.7 L 522.4 54.7 L 522.2 54.7 L 521.9 54.8 L 521.6 54.8 L 521.3 54.8 L 521.0 54.9 L 520.7 54.9 L 520.5 54.9 L 520.2 54.9 L 519.9 55.0 L 519.6 55.0 L 519.3 55.0 L 519.0 55.0 L 518.7 55.0 L 518.5 55.0 L 518.2 55.0 L 517.9 55.0 L 517.6 55.0 L 517.3 55.0 L 517.0 55.0 L 516.7 55.0 L 516.5 55.0 L 516.2 54.9 L 515.9 54.9 L 515.6 54.9 L 515.3 54.9 L 515.0 54.8 L 514.8 54.8 L 514.5 54.8 L 514.2 54.7 L 513.9 54.7 L 513.6 54.7 L 513.3 54.6 L 513.1 54.6 L 512.8 54.5 L 512.5 54.5 L 512.2 54.4 L 511.9 54.3 L 511.7 54.3 L 511.4 54.2 L 511.1 54.2 L 510.8 54.1 L 510.5 54.0 L 510.3 53.9 L 510.0 53.9 L 509.7 53.8 L 509.4 53.7 L 509.2 53.6 L 508.9 53.5 L 508.6 53.4 L 508.4 53.3 L 508.1 53.3 L 507.8 53.2 L 507.6 53.1 L 507.3 53.0 L 507.0 52.8 L 506.8 52.7 L 506.5 52.6 L 506.2 52.5 L 506.0 52.4 L 505.7 52.3 L 505.5 52.2 L 505.2 52.0 L 504.9 51.9 L 504.7 51.8 L 504.4 51.7 L 504.2 51.5 L 503.9 51.4 L 503.7 51.3 L 503.4 51.1 L 503.2 51.0 L 502.9 50.8 L 502.7 50.7 L 502.4 50.5 L 502.2 50.4 L 502.0 50.2 L 501.7 50.1 L 501.5 49.9 L 501.2 49.8 L 501.0 49.6 L 500.8 49.4 L 500.5 49.3 L 500.3 49.1 L 500.1 48.9 L 499.9 48.8 L 499.6 48.6 L 499.4 48.4 L 499.2 48.2"/>
+  </g>
+  <g id="law-of-sines-__g-2">
+    <g id="law-of-sines-__label-2" transform="translate(544.9,202.8) translate(-13.6,-13.0)">
+      <g id="law-of-sines-__g-5">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
+          <defs>
+            <path id="law-of-sines-MJX-4-NCM-I-1D434" d="M137 3C155 3 217 0 236 0C251 0 258 8 258 23C258 32 252 38 239 39C210 40 196 50 196 69C196 78 205 98 224 128C251 173 270 206 283 228L526 228C526 221 527 207 530 185C537 112 541 72 541 67C541 48 519 39 474 39C455 39 446 31 446 15C446 5 452 0 464 0C488 0 564 3 588 3C608 3 679 0 699 0C714 0 721 8 721 24C721 34 712 39 694 39C666 39 649 41 644 44C639 47 635 56 634 71L574 689C571 708 572 716 551 716C539 716 529 710 522 697L178 120C148 70 108 43 59 39C43 38 35 30 35 15C35 5 41 0 52 0C68 0 121 3 137 3M492 577L522 267L307 267Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:A" data-semantic-speech="upper A">
+                <use data-c="1D434" xlink:href="#law-of-sines-MJX-4-NCM-I-1D434"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <path stroke="black" stroke-width="2" fill="none" d="M 542.7 225.0 L 542.7 224.6 L 542.7 224.2 L 542.8 223.8 L 542.8 223.4 L 542.8 223.0 L 542.8 222.7 L 542.9 222.3 L 542.9 221.9 L 542.9 221.5 L 543.0 221.1 L 543.0 220.7 L 543.1 220.3 L 543.2 219.9 L 543.2 219.6 L 543.3 219.2 L 543.4 218.8 L 543.5 218.4 L 543.6 218.0 L 543.6 217.6 L 543.7 217.3 L 543.8 216.9 L 544.0 216.5 L 544.1 216.1 L 544.2 215.8 L 544.3 215.4 L 544.4 215.0 L 544.6 214.7 L 544.7 214.3 L 544.8 213.9 L 545.0 213.6 L 545.1 213.2 L 545.3 212.8 L 545.5 212.5 L 545.6 212.1 L 545.8 211.8 L 546.0 211.4 L 546.2 211.1 L 546.3 210.7 L 546.5 210.4 L 546.7 210.0 L 546.9 209.7 L 547.1 209.4 L 547.3 209.0 L 547.5 208.7 L 547.7 208.4 L 548.0 208.1 L 548.2 207.7 L 548.4 207.4 L 548.7 207.1 L 548.9 206.8 L 549.1 206.5 L 549.4 206.2 L 549.6 205.9 L 549.9 205.6 L 550.1 205.3 L 550.4 205.0 L 550.6 204.7 L 550.9 204.4 L 551.2 204.1 L 551.5 203.8 L 551.7 203.6 L 552.0 203.3 L 552.3 203.0 L 552.6 202.8 L 552.9 202.5 L 553.2 202.2 L 553.5 202.0 L 553.8 201.7 L 554.1 201.5 L 554.4 201.3 L 554.7 201.0 L 555.0 200.8 L 555.3 200.6 L 555.7 200.3 L 556.0 200.1 L 556.3 199.9 L 556.6 199.7 L 557.0 199.5 L 557.3 199.3 L 557.6 199.1 L 558.0 198.9 L 558.3 198.7 L 558.7 198.5 L 559.0 198.3 L 559.4 198.1 L 559.7 198.0 L 560.1 197.8 L 560.4 197.6 L 560.8 197.5 L 561.1 197.3 L 561.5 197.2 L 561.9 197.0 L 562.2 196.9 L 562.6 196.8 L 563.0 196.6 L 563.3 196.5 L 563.7 196.4 L 564.1 196.3 L 564.5 196.2 L 564.8 196.1"/>
+  </g>
+  <g id="law-of-sines-__label-3" transform="translate(426.7,105.0) translate(0.0,-4.1)">
+    <g id="law-of-sines-__g-6">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="9.576px" height="8.200px" role="img" focusable="false" viewBox="0 -442 529 453" x="0.0" y="0.0">
+        <defs>
+          <path id="law-of-sines-MJX-5-NCM-I-1D44E" d="M498 144C498 153 493 158 482 158C474 158 468 151 465 137C445 58 421 18 394 18C377 18 368 32 368 60C368 73 372 97 381 132L438 357C443 376 445 387 445 392C445 412 434 422 412 422C391 422 377 410 370 387C349 424 319 442 281 442C216 442 159 409 109 343C63 281 40 217 40 150C40 63 91-11 175-11C218-11 260 12 300 58C311 20 345-11 392-11C461-11 482 70 498 144M341 374C350 353 355 339 355 330C355 326 354 321 353 314L304 122C301 111 294 99 285 87C248 41 212 18 177 18C138 18 118 48 118 107C118 131 124 167 136 215C157 300 187 357 224 388C244 405 263 413 282 413C309 413 329 400 341 374Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:a" data-semantic-speech="a">
+              <use data-c="1D44E" xlink:href="#law-of-sines-MJX-5-NCM-I-1D44E"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="law-of-sines-__label-4" transform="translate(463.6,229.0) translate(-3.9,-0.0)">
+    <g id="law-of-sines-__g-7">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="7.768px" height="12.760px" role="img" focusable="false" viewBox="0 -694 429 705" x="0.0" y="0.0">
+        <defs>
+          <path id="law-of-sines-MJX-6-NCM-I-1D44F" d="M281 445C245 445 209 428 174 394L243 679C241 688 238 694 226 694C193 694 120 685 107 684C92 682 84 675 84 660C84 650 93 645 112 645C131 645 157 646 157 632C157 628 152 608 143 571L63 249C52 207 47 173 47 148C47 62 93-11 175-11C240-11 297 22 347 89C392 151 415 216 415 283C415 370 364 445 281 445M279 415C318 415 337 385 337 326C337 299 331 263 319 218C297 133 268 75 233 44C213 27 194 19 175 19C134 19 114 51 114 115C114 137 119 170 129 214L151 304C154 319 159 330 165 338C204 389 242 415 279 415Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:b" data-semantic-speech="b">
+              <use data-c="1D44F" xlink:href="#law-of-sines-MJX-6-NCM-I-1D44F"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="law-of-sines-__label-5" transform="translate(549.5,125.0) translate(0.0,-4.1)">
+    <g id="law-of-sines-__g-8">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="7.840px" height="8.200px" role="img" focusable="false" viewBox="0 -442 433 453" x="0.0" y="0.0">
+        <defs>
+          <path id="law-of-sines-MJX-7-NCM-I-1D450" d="M328 325C328 300 341 287 368 287C404 287 427 318 427 354C427 410 368 442 308 442C239 442 176 412 122 353C68 294 41 229 41 159C41 61 106-11 204-11C257-11 304 2 345 27C379 48 404 69 420 90C427 99 430 106 430 109C430 120 425 126 414 126C409 126 404 122 398 114C365 70 324 42 277 30C246 22 223 18 206 18C149 18 121 53 121 122C121 184 150 274 174 317C198 361 249 413 308 413C346 413 372 402 386 381C355 378 328 358 328 325Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:c" data-semantic-speech="c">
+              <use data-c="1D450" xlink:href="#law-of-sines-MJX-7-NCM-I-1D450"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="law-of-sines-__label-6" transform="translate(514.2,125.0) translate(-10.4,-6.4)">
+    <g id="law-of-sines-__g-9">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.424px" height="12.760px" role="img" focusable="false" viewBox="0 -694 576 705" x="0.0" y="0.0">
+        <defs>
+          <path id="law-of-sines-MJX-8-NCM-I-210E" d="M512 138C489 59 457 19 415 19C402 19 395 28 395 47C395 62 401 85 413 116C453 223 473 296 473 335C473 406 427 445 356 445C303 445 257 423 218 380L291 679C289 688 287 694 274 694C241 694 168 685 155 684C140 682 132 675 132 660C132 650 141 645 159 645C180 645 203 646 205 632L59 43C56 32 55 25 55 21C55 0 66-11 87-11C107-11 121-1 128 18L168 182C180 231 189 268 196 293C199 300 207 314 220 334C256 388 300 415 353 415C386 415 402 393 402 350C402 309 382 236 342 130C333 107 329 89 329 74C329 26 365-11 413-11C457-11 492 14 517 65C536 105 546 132 546 145C546 154 541 159 530 159C527 159 512 150 512 138Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:h" data-semantic-speech="h">
+              <use data-c="210E" xlink:href="#law-of-sines-MJX-8-NCM-I-210E"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <line id="law-of-sines-__line-0" x1="518.2" y1="25.0" x2="518.2" y2="225.0" stroke="black" stroke-width="2" stroke-dasharray="5 5 5" fill="none"/>
+  <path id="law-of-sines-__path-1" stroke="black" stroke-width="2" fill="none" d="M 518.2 205.0 L 498.2 205.0 L 498.2 225.0"/>
+</svg>

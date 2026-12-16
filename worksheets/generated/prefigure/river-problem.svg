@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="river-problem-figure" width="500" height="310" viewBox="0 0 500 310">
+  <defs>
+    <clipPath id="river-problem-__clipPath-0">
+      <rect x="100.0" y="5.0" width="300.0" height="300.0"/>
+    </clipPath>
+    <clipPath id="river-problem-__clipPath-1">
+      <rect x="100.0" y="5.0" width="300.0" height="300.0"/>
+    </clipPath>
+  </defs>
+  <g id="river-problem-__group-0">
+    <path id="river-problem-__path-0" d="M 325.0 255.0 L 200.0 255.0 L 325.0 40.0 Z" stroke="black" stroke-width="2" fill="none" clip-path="url(#river-problem-__clipPath-1)"/>
+    <g id="river-problem-__g-0">
+      <g id="river-problem-__label-0" transform="translate(330.0,260.0) translate(0.0,-0.0)">
+        <g id="river-problem-__g-4">
+          <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.648px" height="12.360px" role="img" focusable="false" viewBox="0 -683 754 683" x="0.0" y="0.0">
+            <defs>
+              <path id="river-problem-MJX-2-NCM-I-1D443" d="M555 683L235 683C212 683 201 682 201 660C201 649 212 644 234 644C254 644 294 647 294 631C294 629 293 623 290 613L158 82C152 60 142 47 128 42C121 40 103 39 72 39C50 39 40 37 40 16C40 5 46 0 59 0L184 3L248 2C259 2 299 0 312 0C328 0 336 8 336 24C336 34 325 39 304 39C264 39 244 43 244 52C244 52 245 55 247 68L307 312L472 312C537 312 599 332 657 371C722 414 754 467 754 530C754 629 660 683 555 683M524 644C611 644 654 614 654 554C654 498 626 423 597 397C559 363 509 346 447 346L313 346L379 610C387 644 387 644 429 644Z"/>
+            </defs>
+            <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+              <g data-mml-node="math">
+                <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:P" data-semantic-speech="upper P">
+                  <use data-c="1D443" xlink:href="#river-problem-MJX-2-NCM-I-1D443"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </g>
+      </g>
+      <circle cx="325.0" cy="255.0" r="4" stroke="black" stroke-width="2" fill="red"/>
+    </g>
+    <g id="river-problem-__g-1">
+      <g id="river-problem-__label-1" transform="translate(195.0,260.0) translate(-14.3,-0.0)">
+        <g id="river-problem-__g-5">
+          <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.512px" width="14.320px" height="16.272px" role="img" focusable="false" viewBox="0 -705 791 899" x="0.0" y="0.0">
+            <defs>
+              <path id="river-problem-MJX-3-NCM-I-1D444" d="M306-24C335-24 366-19 399-10C396-48 395-72 395-81C395-156 424-194 481-194C542-194 589-145 612-100C637-48 650-14 650 2C650 11 645 16 635 16C628 16 623 12 620 3C605-43 564-90 508-90C457-90 450-49 442 6C526 39 597 96 654 178C711 260 740 345 740 434C740 513 717 577 670 628C623 679 561 705 484 705C431 705 378 692 325 665C217 612 138 528 87 415C62 358 49 302 49 245C49 88 151-24 306-24M645 466C645 405 630 335 600 254C565 161 511 92 436 48C432 70 426 90 418 108C405 138 381 153 346 153C291 153 241 103 241 48C241 39 242 30 244 23C177 54 144 117 144 213C144 255 152 306 169 366C204 493 267 583 358 636C401 660 441 672 478 672C588 672 645 581 645 466M346 123C383 123 402 96 402 43C402 34 399 29 393 27C365 15 338 9 312 9C284 9 270 22 270 48C270 86 308 123 346 123Z"/>
+            </defs>
+            <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+              <g data-mml-node="math">
+                <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:Q" data-semantic-speech="upper Q">
+                  <use data-c="1D444" xlink:href="#river-problem-MJX-3-NCM-I-1D444"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </g>
+      </g>
+      <circle cx="200.0" cy="255.0" r="4" stroke="black" stroke-width="2" fill="red"/>
+    </g>
+    <g id="river-problem-__g-2">
+      <g id="river-problem-__label-2" transform="translate(325.0,32.0) translate(-6.4,-12.3)">
+        <g id="river-problem-__g-6">
+          <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="12.744px" height="12.256px" role="img" focusable="false" viewBox="0 -677 704 677" x="0.0" y="0.0">
+            <defs>
+              <path id="river-problem-MJX-4-NCM-I-1D447" d="M344 631C344 628 343 621 340 611L208 83C204 68 200 59 197 55C188 44 154 39 94 39C63 39 49 42 49 16C49 5 56 0 69 0C120 0 192 4 235 3L317 2C331 2 386 0 403 0C420 0 428 8 428 24C428 34 416 39 391 39C339 39 309 41 300 46C297 48 295 52 295 58L430 603C433 617 436 626 439 629C443 635 467 638 511 638C566 638 604 634 623 625C642 616 652 595 652 561C652 543 649 517 644 483C642 475 641 469 641 464C641 453 646 447 657 447C666 447 672 456 675 473L702 645C703 650 704 656 704 662C704 672 694 677 673 677L125 677C99 677 97 674 89 655L30 481C27 472 25 466 24 462C24 452 29 447 40 447C48 447 55 455 60 470C85 543 110 588 133 607C159 628 209 638 282 638L321 638C332 638 344 639 344 631Z"/>
+            </defs>
+            <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+              <g data-mml-node="math">
+                <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:T" data-semantic-speech="upper T">
+                  <use data-c="1D447" xlink:href="#river-problem-MJX-4-NCM-I-1D447"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </g>
+      </g>
+      <circle cx="325.0" cy="40.0" r="4" stroke="black" stroke-width="2" fill="red"/>
+    </g>
+  </g>
+  <path id="river-problem-__path-1" stroke="black" stroke-width="2" fill="none" d="M 325.0 225.0 L 295.0 225.0 L 295.0 255.0"/>
+  <g id="river-problem-__g-3">
+    <g id="river-problem-__label-3" transform="translate(230.0,236.0) translate(0.0,-12.6)">
+      <g id="river-problem-__g-7">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="24.872px" height="12.632px" role="img" focusable="false" viewBox="0 -675.9 1374.3 697.9" x="0.0" y="0.0">
+          <defs>
+            <path id="river-problem-MJX-5-NCM-N-35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"/>
+            <path id="river-problem-MJX-5-NCM-N-38" d="M250 666C201 666 158 650 122 618C86 586 68 546 68 497C68 456 83 419 113 386C120 378 142 361 179 335C88 288 42 227 42 153C42 100 64 57 107 24C147-7 194-22 249-22C305-22 354-4 395 32C436 68 457 115 457 170C457 216 441 257 408 294C396 307 365 330 316 361C393 402 431 454 431 515C431 606 344 666 250 666M379 515C379 463 348 418 286 381L167 459C136 479 120 505 120 536C120 596 185 633 249 633C318 633 379 584 379 515M250 14C168 14 99 73 99 153C99 220 136 274 210 315L328 240C376 209 400 174 400 134C400 62 325 14 250 14Z"/>
+            <path id="river-problem-MJX-5-NCM-N-2218" d="M356 250C356 300 347 321 312 356C283 385 247 400 206 400C124 400 56 332 56 250C56 168 124 100 206 100C288 100 356 168 356 250M309 250C309 208 303 200 279 177C259 157 235 147 206 147C149 147 103 193 103 250C103 307 149 353 206 353C263 353 309 307 309 250Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="msup" data-semantic-type="superscript" data-semantic-role="integer" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:58^{\circ}" data-semantic-speech="58 Superscript ring">
+                <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:58" data-semantic-speech="58" data-semantic-prefix="Base">
+                  <use data-c="35" xlink:href="#river-problem-MJX-5-NCM-N-35"/>
+                  <use data-c="38" xlink:href="#river-problem-MJX-5-NCM-N-38" transform="translate(500,0)"/>
+                </g>
+                <g data-mml-node="TeXAtom" transform="translate(1033,393.1) scale(0.707)" data-mjx-texclass="ORD">
+                  <g data-mml-node="mo" data-semantic-type="operator" data-semantic-role="multiplication" data-semantic-annotation="depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:{\circ};texclass:ORD" data-semantic-speech="ring" data-semantic-prefix="Exponent">
+                    <use data-c="2218" xlink:href="#river-problem-MJX-5-NCM-N-2218"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <path stroke="black" stroke-width="2" fill="none" d="M 215.1 229.1 L 215.3 229.2 L 215.6 229.4 L 215.9 229.5 L 216.1 229.7 L 216.4 229.9 L 216.7 230.1 L 216.9 230.2 L 217.2 230.4 L 217.4 230.6 L 217.7 230.8 L 218.0 231.0 L 218.2 231.2 L 218.4 231.3 L 218.7 231.5 L 218.9 231.7 L 219.2 231.9 L 219.4 232.1 L 219.7 232.3 L 219.9 232.5 L 220.1 232.8 L 220.4 233.0 L 220.6 233.2 L 220.8 233.4 L 221.0 233.6 L 221.3 233.8 L 221.5 234.1 L 221.7 234.3 L 221.9 234.5 L 222.1 234.7 L 222.3 235.0 L 222.5 235.2 L 222.8 235.4 L 223.0 235.7 L 223.2 235.9 L 223.4 236.2 L 223.5 236.4 L 223.7 236.7 L 223.9 236.9 L 224.1 237.2 L 224.3 237.4 L 224.5 237.7 L 224.7 237.9 L 224.8 238.2 L 225.0 238.4 L 225.2 238.7 L 225.4 239.0 L 225.5 239.2 L 225.7 239.5 L 225.8 239.8 L 226.0 240.0 L 226.2 240.3 L 226.3 240.6 L 226.5 240.9 L 226.6 241.1 L 226.7 241.4 L 226.9 241.7 L 227.0 242.0 L 227.2 242.3 L 227.3 242.5 L 227.4 242.8 L 227.5 243.1 L 227.7 243.4 L 227.8 243.7 L 227.9 244.0 L 228.0 244.3 L 228.1 244.6 L 228.2 244.9 L 228.3 245.2 L 228.4 245.5 L 228.5 245.8 L 228.6 246.1 L 228.7 246.4 L 228.8 246.7 L 228.9 247.0 L 229.0 247.3 L 229.1 247.6 L 229.1 247.9 L 229.2 248.2 L 229.3 248.5 L 229.3 248.8 L 229.4 249.1 L 229.5 249.4 L 229.5 249.7 L 229.6 250.0 L 229.6 250.3 L 229.7 250.6 L 229.7 250.9 L 229.8 251.3 L 229.8 251.6 L 229.8 251.9 L 229.9 252.2 L 229.9 252.5 L 229.9 252.8 L 229.9 253.1 L 230.0 253.4 L 230.0 253.7 L 230.0 254.1 L 230.0 254.4 L 230.0 254.7 L 230.0 255.0"/>
+  </g>
+  <g id="river-problem-__label-4" transform="translate(262.5,259.0) translate(-9.0,-0.0)">
+    <g id="river-problem-__g-8">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="18.096px" height="12.456px" role="img" focusable="false" viewBox="0 -666 1000 688" x="0.0" y="0.0">
+        <defs>
+          <path id="river-problem-MJX-6-NCM-N-35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"/>
+          <path id="river-problem-MJX-6-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:50" data-semantic-speech="50">
+              <use data-c="35" xlink:href="#river-problem-MJX-6-NCM-N-35"/>
+              <use data-c="30" xlink:href="#river-problem-MJX-6-NCM-N-30" transform="translate(500,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="river-problem-__label-5" transform="translate(329.0,148.8) translate(0.0,-6.4)">
+    <g id="river-problem-__g-9">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="9.408px" height="12.760px" role="img" focusable="false" viewBox="0 -694 520 705" x="0.0" y="0.0">
+        <defs>
+          <path id="river-problem-MJX-7-NCM-I-1D451" d="M429 632L370 389C349 426 320 445 281 445C216 445 159 412 109 345C63 283 40 218 40 151C40 63 91-11 175-11C218-11 260 12 300 59C311 21 345-11 392-11C461-11 483 71 498 145C498 154 493 159 483 159C474 159 468 152 465 138C445 59 421 19 394 19C377 19 368 33 368 60C368 75 370 91 374 107L516 679L516 683C513 690 507 694 499 694C476 694 434 690 374 683C363 682 357 674 357 660C357 650 366 645 384 645C403 645 429 646 429 632M341 376C351 355 356 341 356 332C355 328 354 323 353 316L304 122C301 111 294 99 285 87C248 42 212 19 177 19C138 19 118 49 118 108C118 132 124 168 136 216C157 301 187 359 224 390C244 407 263 415 282 415C309 415 329 402 341 376Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:d" data-semantic-speech="d">
+              <use data-c="1D451" xlink:href="#river-problem-MJX-7-NCM-I-1D451"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <line id="river-problem-__line-0" x1="100.0" y1="40.0" x2="400.0" y2="40.0" stroke="black" stroke-width="2" stroke-dasharray="5 5 5" fill="none"/>
+  <line id="river-problem-__line-1" x1="100.0" y1="255.0" x2="400.0" y2="255.0" stroke="black" stroke-width="2" stroke-dasharray="5 5 5" fill="none"/>
+</svg>
